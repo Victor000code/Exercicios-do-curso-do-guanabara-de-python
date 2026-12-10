@@ -1,0 +1,7 @@
+num = int(input("Digite um numero: "))
+n = str(num)
+print("Analisando a unidade,dezena,centena,milhar....")
+print(f"Unidade: {n[3]}")
+print(f"Dezena: {n[2]}")
+print(f"Centena: {n[1]}")
+print(f"Milhar: {n[0]}")
